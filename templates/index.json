@@ -86,27 +86,20 @@
             "collection": "sweet-a-f",
             "illustration": "candy"
           }
-        },
-        "range_4": {
-          "type": "range",
-          "settings": {
-            "heading": "Fresh A.F.",
-            "text": "Fresh mood. Fresh start.",
-            "collection": "fresh-a-f",
-            "illustration": "flower"
-          }
         }
       },
       "block_order": [
         "range_1",
         "range_2",
-        "range_3",
-        "range_4"
+        "range_3"
       ],
       "settings": {
         "note": "Whatever your mood, there’s an A.F. for that.",
         "heading": "Find your kind of A.F.",
-        "text": "A little sweet, a little seasonal, a whole lot of personality."
+        "text": "A little sweet, a little seasonal, a whole lot of personality.",
+        "layout": "classic",
+        "shop_label": "Shop all candles",
+        "shop_link": ""
       }
     },
     "featured": {
